@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "task_count": 3761,
+  "completed": 3761,
+  "nodes": 42884067482,
+  "solutions": 0,
+  "workers": 6,
+  "task_depth": 5,
+  "ignored_completion_lines": 0,
+  "updated_unix": 1797218590
+}
