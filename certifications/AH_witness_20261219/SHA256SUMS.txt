@@ -1,2 +1,3 @@
 dbbdb2a3576811b304ae02923bd1c14cba67825298164407208cdbf435b9cb0c  A+H_witness.json
 13e375f10c2801d580e1247a664321f965be56152537fefed27442227a13dcf6  A+H_witness_verification.md
+d312e17dc79129babd7c233d9d1a09af3c6851a12dcd1ee873aaa714c1a1cbb5  verify_ah_witness.py
