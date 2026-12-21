@@ -1,0 +1,658 @@
+{
+  "box": [
+    5,
+    5,
+    5
+  ],
+  "cell_id_map": "id = x + 5y + 25z",
+  "rotations": "24 proper rotations (det=+1); reflections excluded from placement sets",
+  "pieces": {
+    "F": {
+      "coords": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "n_orientations": 24,
+      "n_placements": 1080,
+      "sha256": "81077b9ec6fa2abbe8e17adb619e39e120c68b28c0830e286dee879949695496",
+      "achiral": true,
+      "mirror_disjoint": false,
+      "n_mirror_placements": 1080
+    },
+    "G": {
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "n_orientations": 12,
+      "n_placements": 576,
+      "sha256": "83705a517bc4f388b066c18368e38da987209843f12d965aba88e466aa85919d",
+      "achiral": false,
+      "mirror_disjoint": true,
+      "n_mirror_placements": 576
+    },
+    "G'": {
+      "base": "G",
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          -2,
+          1,
+          1
+        ]
+      ],
+      "n_orientations": 12,
+      "n_placements": 576,
+      "sha256": "82d92e122237f8fd92dbddfaa6d2d9da72876268c2a7b88f3c5e451cba1937a0",
+      "achiral": false,
+      "is_mirror": true
+    },
+    "I": {
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "n_orientations": 3,
+      "n_placements": 75,
+      "sha256": "78d200892f4618c02a7c49fb09266d4151242e5bcdd249ba63f8c02df2934c73",
+      "achiral": true,
+      "mirror_disjoint": false,
+      "n_mirror_placements": 75
+    },
+    "S": {
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "n_orientations": 12,
+      "n_placements": 576,
+      "sha256": "f0e9397038c0649507068243adb8c7a2cca3dac7025a96087c10e496aa387c3f",
+      "achiral": false,
+      "mirror_disjoint": true,
+      "n_mirror_placements": 576
+    },
+    "S'": {
+      "base": "S",
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -2,
+          1,
+          0
+        ]
+      ],
+      "n_orientations": 12,
+      "n_placements": 576,
+      "sha256": "8cf0c54ea234f8d8de7ed7a2015872c8d3d8109adf995d276d16de4311745413",
+      "achiral": false,
+      "is_mirror": true
+    },
+    "T": {
+      "coords": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "n_orientations": 12,
+      "n_placements": 540,
+      "sha256": "32aaed4458f14c5970ebdc972ae326b12a9fc9d6540669e15e70eff45ff5fe5f",
+      "achiral": true,
+      "mirror_disjoint": false,
+      "n_mirror_placements": 540
+    }
+  },
+  "entries": {
+    "FG": {
+      "key": "FG",
+      "pieces": [
+        "F",
+        "G"
+      ],
+      "union_placements": 1656,
+      "origin_covering_total": 9,
+      "origin_covering_by_piece": {
+        "F": 6,
+        "G": 3
+      },
+      "n_orbits": 3,
+      "roots": [
+        {
+          "root_index": 0,
+          "root_piece": "F",
+          "root_cells": [
+            0,
+            1,
+            6,
+            7,
+            11
+          ],
+          "orbit_size": 3,
+          "file": "pair_FG_root0.txt",
+          "rowmap": "rowmap_FG_root0.json",
+          "n_rows": 1648,
+          "sha256": "c41c647af641a47b82ede8c546fe7eb4efba19c1e6e2e817b8bc78be638d36fc"
+        },
+        {
+          "root_index": 1,
+          "root_piece": "G",
+          "root_cells": [
+            0,
+            1,
+            6,
+            31,
+            32
+          ],
+          "orbit_size": 3,
+          "file": "pair_FG_root1.txt",
+          "rowmap": "rowmap_FG_root1.json",
+          "n_rows": 1648,
+          "sha256": "f85c3390b6dbc57371a5c2a1462550041dc5b4b85602df251a9015dc42395269"
+        },
+        {
+          "root_index": 2,
+          "root_piece": "F",
+          "root_cells": [
+            0,
+            1,
+            26,
+            27,
+            51
+          ],
+          "orbit_size": 3,
+          "file": "pair_FG_root2.txt",
+          "rowmap": "rowmap_FG_root2.json",
+          "n_rows": 1648,
+          "sha256": "feafc6c791dec4cb1a63fee1600c257edc6ef442cfe5888b90eaf0653e42a1e3"
+        }
+      ]
+    },
+    "FGp": {
+      "key": "FGp",
+      "pieces": [
+        "F",
+        "G'"
+      ],
+      "union_placements": 1656,
+      "origin_covering_total": 9,
+      "origin_covering_by_piece": {
+        "F": 6,
+        "G'": 3
+      },
+      "n_orbits": 3,
+      "roots": [
+        {
+          "root_index": 0,
+          "root_piece": "F",
+          "root_cells": [
+            0,
+            1,
+            6,
+            7,
+            11
+          ],
+          "orbit_size": 3,
+          "file": "pair_FGp_root0.txt",
+          "rowmap": "rowmap_FGp_root0.json",
+          "n_rows": 1648,
+          "sha256": "7075a54c2f5557dd1897d111655c2066618d659ffc2f8c78101b5b0669aa97bb"
+        },
+        {
+          "root_index": 1,
+          "root_piece": "F",
+          "root_cells": [
+            0,
+            1,
+            26,
+            27,
+            51
+          ],
+          "orbit_size": 3,
+          "file": "pair_FGp_root1.txt",
+          "rowmap": "rowmap_FGp_root1.json",
+          "n_rows": 1648,
+          "sha256": "c88febb9f3e1fae19da2162118e3752e12bcf359cb4af362c595486b5c87d361"
+        },
+        {
+          "root_index": 2,
+          "root_piece": "G'",
+          "root_cells": [
+            0,
+            1,
+            26,
+            31,
+            32
+          ],
+          "orbit_size": 3,
+          "file": "pair_FGp_root2.txt",
+          "rowmap": "rowmap_FGp_root2.json",
+          "n_rows": 1648,
+          "sha256": "70db468bda3e5b5101412b9a1675a89a431793a733b25381a653b55e3f06c5f6"
+        }
+      ]
+    },
+    "GSp": {
+      "key": "GSp",
+      "pieces": [
+        "G",
+        "S'"
+      ],
+      "union_placements": 1152,
+      "origin_covering_total": 9,
+      "origin_covering_by_piece": {
+        "G": 3,
+        "S'": 6
+      },
+      "n_orbits": 3,
+      "roots": [
+        {
+          "root_index": 0,
+          "root_piece": "S'",
+          "root_cells": [
+            0,
+            1,
+            2,
+            5,
+            27
+          ],
+          "orbit_size": 3,
+          "file": "pair_GSp_root0.txt",
+          "rowmap": "rowmap_GSp_root0.json",
+          "n_rows": 1144,
+          "sha256": "7ef77611681916e5c049f2954be3ec618bdccec7dde42ff2c4b634906ba0aa80"
+        },
+        {
+          "root_index": 1,
+          "root_piece": "S'",
+          "root_cells": [
+            0,
+            1,
+            6,
+            11,
+            36
+          ],
+          "orbit_size": 3,
+          "file": "pair_GSp_root1.txt",
+          "rowmap": "rowmap_GSp_root1.json",
+          "n_rows": 1144,
+          "sha256": "53decff7a1100fd0808a1c7f2f5be90d81d41f96450050e65b5640eabd647ab0"
+        },
+        {
+          "root_index": 2,
+          "root_piece": "G",
+          "root_cells": [
+            0,
+            1,
+            6,
+            31,
+            32
+          ],
+          "orbit_size": 3,
+          "file": "pair_GSp_root2.txt",
+          "rowmap": "rowmap_GSp_root2.json",
+          "n_rows": 1144,
+          "sha256": "9748f856e199859f1e9988aef7f150326a3614cc75179925b751f5d72f3be492"
+        }
+      ]
+    },
+    "IS": {
+      "key": "IS",
+      "pieces": [
+        "I",
+        "S"
+      ],
+      "union_placements": 651,
+      "origin_covering_total": 9,
+      "origin_covering_by_piece": {
+        "I": 3,
+        "S": 6
+      },
+      "n_orbits": 3,
+      "roots": [
+        {
+          "root_index": 0,
+          "root_piece": "I",
+          "root_cells": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "orbit_size": 3,
+          "file": "pair_IS_root0.txt",
+          "rowmap": "rowmap_IS_root0.json",
+          "n_rows": 643,
+          "sha256": "c29347a75e015803443e56cd3c0180ca49ae03afebfd974a15316f6b8927ac32"
+        },
+        {
+          "root_index": 1,
+          "root_piece": "S",
+          "root_cells": [
+            0,
+            1,
+            2,
+            7,
+            25
+          ],
+          "orbit_size": 3,
+          "file": "pair_IS_root1.txt",
+          "rowmap": "rowmap_IS_root1.json",
+          "n_rows": 643,
+          "sha256": "9be33c4d6c04c660956bc063a521ccb32b9afa5da756b49f86bd23bfe2999213"
+        },
+        {
+          "root_index": 2,
+          "root_piece": "S",
+          "root_cells": [
+            0,
+            1,
+            26,
+            51,
+            56
+          ],
+          "orbit_size": 3,
+          "file": "pair_IS_root2.txt",
+          "rowmap": "rowmap_IS_root2.json",
+          "n_rows": 643,
+          "sha256": "bc6530843a58c620c42b545fdec081d50b5222f225fdd0208b57a3489a452cdc"
+        }
+      ]
+    },
+    "ISp": {
+      "key": "ISp",
+      "pieces": [
+        "I",
+        "S'"
+      ],
+      "union_placements": 651,
+      "origin_covering_total": 9,
+      "origin_covering_by_piece": {
+        "I": 3,
+        "S'": 6
+      },
+      "n_orbits": 3,
+      "roots": [
+        {
+          "root_index": 0,
+          "root_piece": "I",
+          "root_cells": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "orbit_size": 3,
+          "file": "pair_ISp_root0.txt",
+          "rowmap": "rowmap_ISp_root0.json",
+          "n_rows": 643,
+          "sha256": "c8ff0551d3a9e05360036f4229b3afb49db0a07fa62240235806141b76a746a3"
+        },
+        {
+          "root_index": 1,
+          "root_piece": "S'",
+          "root_cells": [
+            0,
+            1,
+            2,
+            5,
+            27
+          ],
+          "orbit_size": 3,
+          "file": "pair_ISp_root1.txt",
+          "rowmap": "rowmap_ISp_root1.json",
+          "n_rows": 643,
+          "sha256": "126c9d96d8325d4bc0198e4f10d38c9ce323dd2b641923db00ccdd72c6b49112"
+        },
+        {
+          "root_index": 2,
+          "root_piece": "S'",
+          "root_cells": [
+            0,
+            1,
+            6,
+            11,
+            36
+          ],
+          "orbit_size": 3,
+          "file": "pair_ISp_root2.txt",
+          "rowmap": "rowmap_ISp_root2.json",
+          "n_rows": 643,
+          "sha256": "229e892ccd62350e674bdeddeab8f6d77208feb50bbb364bf9015e6e00242f84"
+        }
+      ]
+    },
+    "ST": {
+      "key": "ST",
+      "pieces": [
+        "S",
+        "T"
+      ],
+      "union_placements": 1116,
+      "origin_covering_total": 12,
+      "origin_covering_by_piece": {
+        "S": 6,
+        "T": 6
+      },
+      "n_orbits": 4,
+      "roots": [
+        {
+          "root_index": 0,
+          "root_piece": "T",
+          "root_cells": [
+            0,
+            1,
+            2,
+            6,
+            11
+          ],
+          "orbit_size": 3,
+          "file": "pair_ST_root0.txt",
+          "rowmap": "rowmap_ST_root0.json",
+          "n_rows": 1105,
+          "sha256": "0a85507ba8ae6991413e1b7dc792053c940efd1704c0ec25c376d0e8042c2675"
+        },
+        {
+          "root_index": 1,
+          "root_piece": "S",
+          "root_cells": [
+            0,
+            1,
+            2,
+            7,
+            25
+          ],
+          "orbit_size": 3,
+          "file": "pair_ST_root1.txt",
+          "rowmap": "rowmap_ST_root1.json",
+          "n_rows": 1105,
+          "sha256": "f44e8ad952baf226bf0349318d2066d32ecf9263281c846da8a76d9c7eb8364a"
+        },
+        {
+          "root_index": 2,
+          "root_piece": "T",
+          "root_cells": [
+            0,
+            1,
+            2,
+            26,
+            51
+          ],
+          "orbit_size": 3,
+          "file": "pair_ST_root2.txt",
+          "rowmap": "rowmap_ST_root2.json",
+          "n_rows": 1105,
+          "sha256": "7340308730364b1406eee973e5c53035acb1c95c06fecb37d7c7d4c28fc208c4"
+        },
+        {
+          "root_index": 3,
+          "root_piece": "S",
+          "root_cells": [
+            0,
+            1,
+            26,
+            51,
+            56
+          ],
+          "orbit_size": 3,
+          "file": "pair_ST_root3.txt",
+          "rowmap": "rowmap_ST_root3.json",
+          "n_rows": 1105,
+          "sha256": "e3507a4c7d5ad96d9f5057626b56b78c6f169718791f08035956c3b71c3e7f17"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "title": "Sicherman 5x5x5 cube catalogue \u2014 six yellow (unique-tiling) entries \u2014 independent verification",
+  "machine": "nz-vdi-psecker (10.16.0.163), user psecker2, Ubuntu 24.04.5 LTS",
+  "date": "2026-12-22",
+  "reference": "https://sicherman.net/c5cube2/index.html",
+  "notation": {
+    "cell_id": "x + 5y + 25z, (x,y,z) in [0,5)^3",
+    "chirality_resolution": "repo registry S coordinates are the mirror of Sicherman's S; S = mirror(repo S), S' = repo S; G,F,I,T as repo",
+    "engines": [
+      "A: certified C++ solver_ckpt SHA-256 372950b15054fbf1efa66e6ff45b54e960be47e7a81a71368446271421e85fd4 (identical to published A+H census binary)",
+      "B: independent pure-Python exact-cover solver (this audit); full enumeration cross-checked on one entry (raw count equality); structural verification on all solutions"
+    ]
+  },
+  "entries": {
+    "FG": {
+      "catalogue_cell": {
+        "row": "F",
+        "col": "G"
+      },
+      "pair": "F+G",
+      "published_tiling_image": "5-16-21.png",
+      "published_png_sha256": "7d5e12a92aa59f60a3854871c78d2bf859e24df8ea71c4d0b50b5b90efb541f7",
+      "raw_distinct_solutions": 24,
+      "single_type_solutions": 0,
+      "malformed_dump_lines": 0,
+      "mixture_counts": {
+        "('F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'G', 'G', 'G', 'G', 'G', 'G', 'G', 'G')": 24
+      },
+      "proper_rotation_classes": 8,
+      "proper_class_size_hist": {
+        "3": 8
+      },
+      "reflection_inclusive_classes_intersecting_entry": 1,
+      "oh_class_size_hist": {
+        "24": 1
+      },
+      "family": {
+        "members": [
+          "FG",
+          "FGp"
+        ],
+        "union_raw_solutions": 48,
+        "reflection_inclusive_classes_family_total": 1,
+        "reflection_inclusive_class_size_hist": {
+          "48": 1
+        }
+      },
+      "uniqueness": {
+        "unique_up_to_all_cube_symmetries": true,
+        "unique_up_to_proper_rotations_only": false
+      }
+    },
+    "FGp": {
+      "catalogue_cell": {
+        "row": "F",
+        "col": "G\u2032"
+      },
+      "pair": "F+G\u2032",
+      "published_tiling_image": "5-16-21.png",
+      "published_png_sha256": "7d5e12a92aa59f60a3854871c78d2bf859e24df8ea71c4d0b50b5b90efb541f7",
+      "raw_distinct_solutions": 24,
+      "single_type_solutions": 0,
+      "malformed_dump_lines": 0,
+      "mixture_counts": {
+        "('F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', 'F', \"G'\", \"G'\", \"G'\", \"G'\", \"G'\", \"G'\", \"G'\", \"G'\")": 24
+      },
+      "proper_rotation_classes": 8,
+      "proper_class_size_hist": {
+        "3": 8
+      },
+      "reflection_inclusive_classes_intersecting_entry": 1,
+      "oh_class_size_hist": {
+        "24": 1
+      },
+      "family": {
+        "members": [
+          "FG",
+          "FGp"
+        ],
+        "union_raw_solutions": 48,
+        "reflection_inclusive_classes_family_total": 1,
+        "reflection_inclusive_class_size_hist": {
+          "48": 1
+        }
+      },
+      "uniqueness": {
+        "unique_up_to_all_cube_symmetries": true,
+        "unique_up_to_proper_rotations_only": false
+      }
+    },
+    "GSp": {
+      "catalogue_cell": {
+        "row": "G",
+        "col": "S\u2032"
+      },
+      "pair": "G+S\u2032",
+      "published_tiling_image": "5-21-10r.png",
+      "published_png_sha256": "0cf40c9b20da58ad0e31d8d4fc507e5e7bfac3f9e5c9634a4cab1cf1e40d79ea",
+      "raw_distinct_solutions": 24,
+      "single_type_solutions": 0,
+      "malformed_dump_lines": 0,
+      "mixture_counts": {
+        "('G', 'G', 'G', 'G', 'G', 'G', 'G', 'G', 'G', 'G', 'G', 'G', \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\")": 24
+      },
+      "proper_rotation_classes": 8,
+      "proper_class_size_hist": {
+        "3": 8
+      },
+      "reflection_inclusive_classes_intersecting_entry": 1,
+      "oh_class_size_hist": {
+        "24": 1
+      },
+      "family": {
+        "members": [
+          "GSp",
+          "GpS"
+        ],
+        "union_raw_solutions": 48,
+        "reflection_inclusive_classes_family_total": 1,
+        "reflection_inclusive_class_size_hist": {
+          "48": 1
+        }
+      },
+      "uniqueness": {
+        "unique_up_to_all_cube_symmetries": true,
+        "unique_up_to_proper_rotations_only": false
+      }
+    },
+    "IS": {
+      "catalogue_cell": {
+        "row": "I",
+        "col": "S"
+      },
+      "pair": "I+S",
+      "published_tiling_image": "5-1-10.png",
+      "published_png_sha256": "01446b0559de8fc2bec4c30de438cd9be35e3459788182592fc7852d696c3e55",
+      "raw_distinct_solutions": 12,
+      "single_type_solutions": 93,
+      "malformed_dump_lines": 0,
+      "mixture_counts": {
+        "('I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'S')": 12
+      },
+      "proper_rotation_classes": 4,
+      "proper_class_size_hist": {
+        "3": 4
+      },
+      "reflection_inclusive_classes_intersecting_entry": 1,
+      "oh_class_size_hist": {
+        "12": 1
+      },
+      "family": {
+        "members": [
+          "IS",
+          "ISp"
+        ],
+        "union_raw_solutions": 24,
+        "reflection_inclusive_classes_family_total": 1,
+        "reflection_inclusive_class_size_hist": {
+          "24": 1
+        }
+      },
+      "uniqueness": {
+        "unique_up_to_all_cube_symmetries": true,
+        "unique_up_to_proper_rotations_only": false
+      }
+    },
+    "ISp": {
+      "catalogue_cell": {
+        "row": "I",
+        "col": "S\u2032"
+      },
+      "pair": "I+S\u2032",
+      "published_tiling_image": "5-1-10.png",
+      "published_png_sha256": "01446b0559de8fc2bec4c30de438cd9be35e3459788182592fc7852d696c3e55",
+      "raw_distinct_solutions": 12,
+      "single_type_solutions": 93,
+      "malformed_dump_lines": 0,
+      "mixture_counts": {
+        "('I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', 'I', \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\", \"S'\")": 12
+      },
+      "proper_rotation_classes": 4,
+      "proper_class_size_hist": {
+        "3": 4
+      },
+      "reflection_inclusive_classes_intersecting_entry": 1,
+      "oh_class_size_hist": {
+        "12": 1
+      },
+      "family": {
+        "members": [
+          "IS",
+          "ISp"
+        ],
+        "union_raw_solutions": 24,
+        "reflection_inclusive_classes_family_total": 1,
+        "reflection_inclusive_class_size_hist": {
+          "24": 1
+        }
+      },
+      "uniqueness": {
+        "unique_up_to_all_cube_symmetries": true,
+        "unique_up_to_proper_rotations_only": false
+      }
+    },
+    "ST": {
+      "catalogue_cell": {
+        "row": "S",
+        "col": "T"
+      },
+      "pair": "S+T",
+      "published_tiling_image": "5-10-12.png",
+      "published_png_sha256": "6ebaf3f9b71b4c81223f1cd7f3ed89ab0a0e8119d2ac6984dc4efa4a0813a7df",
+      "raw_distinct_solutions": 24,
+      "single_type_solutions": 0,
+      "malformed_dump_lines": 0,
+      "mixture_counts": {
+        "('S', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'S', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T')": 24
+      },
+      "proper_rotation_classes": 8,
+      "proper_class_size_hist": {
+        "3": 8
+      },
+      "reflection_inclusive_classes_intersecting_entry": 1,
+      "oh_class_size_hist": {
+        "24": 1
+      },
+      "family": {
+        "members": [
+          "ST",
+          "SpT"
+        ],
+        "union_raw_solutions": 48,
+        "reflection_inclusive_classes_family_total": 1,
+        "reflection_inclusive_class_size_hist": {
+          "48": 1
+        }
+      },
+      "uniqueness": {
+        "unique_up_to_all_cube_symmetries": true,
+        "unique_up_to_proper_rotations_only": false
+      }
+    }
+  },
+  "red_validations": {
+    "GGp_red": 0,
+    "GT_red": 0,
+    "TW_red": 0,
+    "FX_red": 0
+  },
+  "artifacts": {
+    "html_index_sha256": "cf89100a2a084a1023bc55900752b5566e75a28f2de206efebf62497fee4e93e",
+    "nomenclature_html_sha256": "7e1d8b2aee68033b6ab1741a7909c73496fcd0b9c9b415cda70596eea58a9320",
+    "solver_sha256": "372950b15054fbf1efa66e6ff45b54e960be47e7a81a71368446271421e85fd4"
+  }
+}
