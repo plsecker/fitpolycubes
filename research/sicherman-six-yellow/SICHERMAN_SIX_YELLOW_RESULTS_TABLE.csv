@@ -1,0 +1,7 @@
+entry,catalogue_row,catalogue_col,pair,published_tiling_png,raw_pair_tilings,single_type_tilings,malformed_lines,proper_rotation_classes,proper_orbit_sizes,reflection_inclusive_classes_intersecting_entry,oh_orbit_sizes,family_members,family_union_raw_solutions,family_reflection_inclusive_classes_total,unique_up_to_all_cube_symmetries,unique_up_to_proper_rotations_only,mixture_composition
+FG,F,G,F+G,png/5-16-21.png,24,0,0,8,"{3: 8}",1,"{24: 1}",FG+FGp,48,1,true,false,"17 F + 8 G"
+FGp,F,G′,F+G′,png/5-16-21.png,24,0,0,8,"{3: 8}",1,"{24: 1}",FG+FGp,48,1,true,false,"17 F + 8 G′"
+GSp,G,S′,G+S′,png/5-21-10r.png,24,0,0,8,"{3: 8}",1,"{24: 1}",GSp+GpS,48,1,true,false,"12 G + 13 S′"
+IS,I,S,I+S,png/5-1-10.png,12,93,0,4,"{3: 4}",1,"{12: 1}",IS+ISp,24,1,true,false,"17 I + 8 S"
+ISp,I,S′,I+S′,png/5-1-10.png,12,93,0,4,"{3: 4}",1,"{12: 1}",IS+ISp,24,1,true,false,"17 I + 8 S′"
+ST,S,T,S+T,png/5-10-12.png,24,0,0,8,"{3: 8}",1,"{24: 1}",ST+SpT,48,1,true,false,"15 S + 10 T"

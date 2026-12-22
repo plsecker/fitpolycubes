@@ -1,0 +1,16 @@
+Piece: X
+Box: 5 x 5 x 5
+Cells: 125
+Expected pieces: 25
+Placements file: placements/pair_FX_red_full.txt
+Placements loaded: 1215
+X CSR: 6075 entries
+Y CSR: 6075 entries
+
+=== RESULTS ===
+Nodes: 3179
+Solutions: 0
+Dead ends: 1259
+Max depth: 17 / 25
+Time: 0.0136434 s
+Nodes/sec: 233007

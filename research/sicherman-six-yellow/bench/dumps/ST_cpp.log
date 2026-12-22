@@ -1,0 +1,17 @@
+Piece: X
+Box: 5 x 5 x 5
+Cells: 125
+Expected pieces: 25
+Placements file: placements/pair_ST_full.txt
+Placements loaded: 1116
+X CSR: 5580 entries
+Y CSR: 5580 entries
+
+=== RESULTS ===
+Nodes: 15136050
+Solutions: 24
+Dead ends: 6572090
+Max depth: 25 / 25
+Time: 47.0625 s
+Nodes/sec: 321616
+Solutions/sec: 0.50996

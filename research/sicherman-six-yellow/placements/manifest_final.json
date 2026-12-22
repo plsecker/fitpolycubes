@@ -1,0 +1,98 @@
+{
+  "FG": {
+    "pieces": [
+      "F",
+      "G"
+    ],
+    "n_placements": 1656,
+    "audit": true
+  },
+  "FGp": {
+    "pieces": [
+      "F",
+      "G'"
+    ],
+    "n_placements": 1656,
+    "audit": true
+  },
+  "GSp": {
+    "pieces": [
+      "G",
+      "S'"
+    ],
+    "n_placements": 1152,
+    "audit": true
+  },
+  "IS": {
+    "pieces": [
+      "I",
+      "S"
+    ],
+    "n_placements": 651,
+    "audit": true
+  },
+  "ISp": {
+    "pieces": [
+      "I",
+      "S'"
+    ],
+    "n_placements": 651,
+    "audit": true
+  },
+  "ST": {
+    "pieces": [
+      "S",
+      "T"
+    ],
+    "n_placements": 1116,
+    "audit": true
+  },
+  "GpS": {
+    "pieces": [
+      "G'",
+      "S"
+    ],
+    "n_placements": 1152,
+    "audit": false
+  },
+  "SpT": {
+    "pieces": [
+      "S'",
+      "T"
+    ],
+    "n_placements": 1116,
+    "audit": false
+  },
+  "GGp_red": {
+    "pieces": [
+      "G",
+      "G'"
+    ],
+    "n_placements": 1152,
+    "audit": false
+  },
+  "GT_red": {
+    "pieces": [
+      "G",
+      "T"
+    ],
+    "n_placements": 1116,
+    "audit": false
+  },
+  "TW_red": {
+    "pieces": [
+      "T",
+      "W"
+    ],
+    "n_placements": 1080,
+    "audit": false
+  },
+  "FX_red": {
+    "pieces": [
+      "F",
+      "X"
+    ],
+    "n_placements": 1215,
+    "audit": false
+  }
+}

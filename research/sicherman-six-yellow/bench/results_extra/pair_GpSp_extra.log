@@ -1,0 +1,17 @@
+Piece: X
+Box: 5 x 5 x 5
+Cells: 125
+Expected pieces: 25
+Placements file: placements/pair_GpSp_extra.txt
+Placements loaded: 1152
+X CSR: 5760 entries
+Y CSR: 5760 entries
+
+=== RESULTS ===
+Nodes: 3958274
+Solutions: 24
+Dead ends: 1676948
+Max depth: 25 / 25
+Time: 12.2413 s
+Nodes/sec: 323354
+Solutions/sec: 1.96057

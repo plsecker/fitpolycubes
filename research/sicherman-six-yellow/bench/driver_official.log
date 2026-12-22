@@ -1,0 +1,85 @@
+=== AUDIT ENTRIES ===
+--- FG
+exit=0
+Placements loaded: 1656
+Nodes: 8395717
+Solutions: 24
+Time: 33.3555 s
+Nodes/sec: 251704
+Solutions/sec: 0.719522
+24
+--- FGp
+exit=0
+Placements loaded: 1656
+Nodes: 8470881
+Solutions: 24
+Time: 33.6611 s
+Nodes/sec: 251652
+Solutions/sec: 0.71299
+24
+--- GSp
+exit=0
+Placements loaded: 1152
+Nodes: 3979413
+Solutions: 24
+Time: 12.3934 s
+Nodes/sec: 321090
+Solutions/sec: 1.93651
+24
+--- IS
+exit=0
+Placements loaded: 651
+Nodes: 2865803
+Solutions: 105
+Time: 6.86921 s
+Nodes/sec: 417196
+Solutions/sec: 15.2856
+105
+--- ISp
+exit=0
+Placements loaded: 651
+Nodes: 2845149
+Solutions: 105
+Time: 6.80152 s
+Nodes/sec: 418311
+Solutions/sec: 15.4377
+105
+--- ST
+exit=0
+Placements loaded: 1116
+Nodes: 15136050
+Solutions: 24
+Time: 47.0625 s
+Nodes/sec: 321616
+Solutions/sec: 0.50996
+24
+=== RED VALIDATIONS ===
+--- GGp_red
+exit=0
+Placements loaded: 1152
+Nodes: 64
+Solutions: 0
+Time: 0.000216425 s
+Nodes/sec: 295714
+--- GT_red
+exit=0
+Placements loaded: 1116
+Nodes: 628640
+Solutions: 0
+Time: 1.97326 s
+Nodes/sec: 318579
+--- TW_red
+exit=0
+Placements loaded: 1080
+Nodes: 11979014
+Solutions: 0
+Time: 35.0972 s
+Nodes/sec: 341310
+--- FX_red
+exit=0
+Placements loaded: 1215
+Nodes: 3179
+Solutions: 0
+Time: 0.0136434 s
+Nodes/sec: 233007
+ALL DONE

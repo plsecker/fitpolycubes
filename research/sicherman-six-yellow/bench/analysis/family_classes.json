@@ -1,0 +1,86 @@
+{
+  "FG": {
+    "family": "FG+FGp",
+    "n_a": 24,
+    "n_b": 24,
+    "n_union": 48,
+    "affine_classes_intersecting_a": 1,
+    "affine_classes_intersecting_b": 1,
+    "affine_classes_total_family": 1,
+    "affine_class_size_hist": {
+      "48": 1
+    }
+  },
+  "IS": {
+    "family": "IS+ISp",
+    "n_a": 12,
+    "n_b": 12,
+    "n_union": 24,
+    "affine_classes_intersecting_a": 1,
+    "affine_classes_intersecting_b": 1,
+    "affine_classes_total_family": 1,
+    "affine_class_size_hist": {
+      "24": 1
+    }
+  },
+  "GSp": {
+    "family": "GSp+GpS",
+    "n_a": 24,
+    "n_b": 24,
+    "n_union": 48,
+    "affine_classes_intersecting_a": 1,
+    "affine_classes_intersecting_b": 1,
+    "affine_classes_total_family": 1,
+    "affine_class_size_hist": {
+      "48": 1
+    }
+  },
+  "ST": {
+    "family": "ST+SpT",
+    "n_a": 24,
+    "n_b": 24,
+    "n_union": 48,
+    "affine_classes_intersecting_a": 1,
+    "affine_classes_intersecting_b": 1,
+    "affine_classes_total_family": 1,
+    "affine_class_size_hist": {
+      "48": 1
+    }
+  },
+  "FG_closure": {
+    "entry": "FG",
+    "n_solutions": 24,
+    "n_affine_orbits": 1,
+    "images_outside_entry": 24,
+    "orbit_sizes": [
+      48
+    ]
+  },
+  "IS_closure": {
+    "entry": "IS",
+    "n_solutions": 12,
+    "n_affine_orbits": 1,
+    "images_outside_entry": 24,
+    "orbit_sizes": [
+      24
+    ]
+  },
+  "ST_closure": {
+    "entry": "ST",
+    "n_solutions": 24,
+    "n_affine_orbits": 1,
+    "images_outside_entry": 24,
+    "orbit_sizes": [
+      48
+    ]
+  },
+  "GSp_closure": {
+    "entry": "GSp",
+    "n_solutions": 24,
+    "n_affine_orbits": 1,
+    "images_outside_entry": 24,
+    "orbit_sizes": [
+      48
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+Piece: F
+Box: 5 x 5 x 5
+Cells: 125
+Expected pieces: 25
+Placements file: placements/pair_FG_full.txt
+Placements loaded: 1656
+X CSR: 8280 entries
+Y CSR: 8280 entries
+
+=== RESULTS ===
+Nodes: 8395717
+Solutions: 24
+Dead ends: 4169088
+Max depth: 25 / 25
+Time: 33.3263 s
+Nodes/sec: 251924
+Solutions/sec: 0.720151
