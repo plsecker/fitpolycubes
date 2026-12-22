@@ -1,0 +1,102 @@
+{
+  "pair": "A+R",
+  "box": [
+    5,
+    5,
+    5
+  ],
+  "convention": "A (proper rotations only, det=+1; single handedness of R; A achiral so mirror collapse covers A+R' by reflection)",
+  "pieces_required": "at least one copy of each of A and R",
+  "roots": {
+    "0": {
+      "status": "complete",
+      "task_count": 884,
+      "completed": 884,
+      "nodes": 61033371,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "1": {
+      "status": "complete",
+      "task_count": 610,
+      "completed": 610,
+      "nodes": 31070089,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "2": {
+      "status": "complete",
+      "task_count": 715,
+      "completed": 715,
+      "nodes": 38699054,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "3": {
+      "status": "complete",
+      "task_count": 585,
+      "completed": 585,
+      "nodes": 17066463,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "4": {
+      "status": "complete",
+      "task_count": 348,
+      "completed": 348,
+      "nodes": 9632678,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "5": {
+      "status": "complete",
+      "task_count": 195,
+      "completed": 195,
+      "nodes": 9444224,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "6": {
+      "status": "complete",
+      "task_count": 209,
+      "completed": 209,
+      "nodes": 4882647,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    }
+  },
+  "total_nodes": 171828526,
+  "total_tasks": 3546,
+  "conclusion": "UNSAT: no tiling of 5x5x5 by A and R under Convention A",
+  "solver": {
+    "binary": "solver_ckpt",
+    "sha256": "372950b15054fbf1efa66e6ff45b54e960be47e7a81a71368446271421e85fd4",
+    "repo_head": "7ea861f97b8c429c700029a2a2ac781f5a112840",
+    "flags": "conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0",
+    "parallel_workers": 2,
+    "task_depth": 5
+  },
+  "placements_sha256": {
+    "pair_AR_root0.txt": "faf6368b1e3ce769d57544131cc7a5f1d55fa1f9986fa207bcef77283798995c",
+    "pair_AR_root1.txt": "c17efc688d02b7a59575d50ef70e836acf0114646d4fb998233e2cd089f3b815",
+    "pair_AR_root2.txt": "0dc264ea84b081acfe96636c7522ccdb892a912b61d95693ca941dc3a8cba311",
+    "pair_AR_root3.txt": "98e06130b288bf40025f8d8a0d3fec04c9fad74fc122b30f766415ae5a0cc8e9",
+    "pair_AR_root4.txt": "8cb5c6f46b8dba4334fded4704bd0011136aeac05d6a378c5e4d6a2d0da66b2a",
+    "pair_AR_root5.txt": "fb7c2f8befd0fc50d0087444bb3bb7959b0fae898cbe06b836cb226284ba6b9a",
+    "pair_AR_root6.txt": "8c01c377147c6762db5839b39e4d670f2cc131cdc3ae30ec5a2cf102aba371ee"
+  }
+}

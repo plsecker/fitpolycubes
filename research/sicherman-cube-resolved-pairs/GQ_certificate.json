@@ -1,0 +1,125 @@
+{
+  "pair": "G+Q",
+  "box": [
+    5,
+    5,
+    5
+  ],
+  "convention": "A (proper rotations only, det=+1; single handedness of G; Q achiral)",
+  "pieces_required": "at least one copy of each of G and Q",
+  "roots": {
+    "0": {
+      "checkpoint_dir": "ckpt/root0",
+      "status": "complete",
+      "task_count": 3130,
+      "completed": 3130,
+      "nodes": 2644027743,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "placements_fnv64": [
+        "placements_fnv64 00677e079c77ba31"
+      ],
+      "num_rows": [
+        "num_rows 2095"
+      ],
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "1": {
+      "checkpoint_dir": "ckpt/root1",
+      "status": "complete",
+      "task_count": 1423,
+      "completed": 1423,
+      "nodes": 2265789957,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "placements_fnv64": [
+        "placements_fnv64 bb0b7703d9c6567e"
+      ],
+      "num_rows": [
+        "num_rows 2095"
+      ],
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "2": {
+      "checkpoint_dir": "ckpt/test_root2",
+      "status": "complete",
+      "task_count": 1342,
+      "completed": 1342,
+      "nodes": 2051934976,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "placements_fnv64": [
+        "placements_fnv64 68f1929550225973"
+      ],
+      "num_rows": [
+        "num_rows 2095"
+      ],
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "3": {
+      "checkpoint_dir": "ckpt/root3",
+      "status": "complete",
+      "task_count": 1294,
+      "completed": 1294,
+      "nodes": 2261829818,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "placements_fnv64": [
+        "placements_fnv64 c2f0891d69e3222a"
+      ],
+      "num_rows": [
+        "num_rows 2095"
+      ],
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "4": {
+      "checkpoint_dir": "ckpt/root4",
+      "status": "complete",
+      "task_count": 384,
+      "completed": 384,
+      "nodes": 589450432,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "placements_fnv64": [
+        "placements_fnv64 0db630a17dae5fdd"
+      ],
+      "num_rows": [
+        "num_rows 2095"
+      ],
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    },
+    "5": {
+      "checkpoint_dir": "ckpt/root5",
+      "status": "complete",
+      "task_count": 282,
+      "completed": 282,
+      "nodes": 286449812,
+      "solutions": 0,
+      "workers": 2,
+      "task_depth": 5,
+      "placements_fnv64": [
+        "placements_fnv64 60d709465f947006"
+      ],
+      "num_rows": [
+        "num_rows 2095"
+      ],
+      "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0"
+    }
+  },
+  "total_nodes": 10099482738,
+  "total_tasks": 7855,
+  "conclusion": "UNSAT: no tiling of 5x5x5 by G and Q under Convention A",
+  "solver": {
+    "binary": "solver_ckpt",
+    "sha256": "372950b15054fbf1efa66e6ff45b54e960be47e7a81a71368446271421e85fd4",
+    "repo_head": "7ea861f97b8c429c700029a2a2ac781f5a112840",
+    "flags": "flags conn=0 conn_thr=0 sym=0 pcol=0 pcolcomp=0 pprop=0",
+    "parallel_workers": 2,
+    "task_depth": 5
+  }
+}
