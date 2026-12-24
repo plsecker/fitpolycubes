@@ -1,0 +1,59 @@
+{
+  "task_id": "TW2-J9-RC-01",
+  "authorisation": "EXPLICITLY APPROVED BY OPERATOR (2026-12-24)",
+  "session": "TW2-J9-RC-01 (existing recovery session)",
+  "timestamp_utc": "2026-12-24T12:16:06Z (pre-recovery)",
+  "timestamp_post_recovery_utc": "2026-12-24T12:18:00Z",
+  "objective": "Requeue the verified 8,462 stranded RUNNING roots into the dispatchable pool and let the existing supervisor resume dispatch",
+  "source_census": "TW2_J9_POST_DEPLOYMENT_ROOT_OWNERSHIP_CENSUS.json",
+  "source_census_hash": "calculated at runtime from file",
+  "pre_recovery_ledger_hash": "1fcd193fc9f1d8deaa3c8e50e5cae6c1d737dcd7889923e7bc1d835937650c34",
+  "pre_recovery_ledger_size": 960568,
+  "post_recovery_ledger_hash": "73c6f0e41e59255444769975a37abad02283f078bb49bed759919e8757f2d5dc",
+  "post_recovery_ledger_size": 861299,
+  "target_root_count": 8462,
+  "protected_records": {
+    "abandoned": 5,
+    "historical_active": 41,
+    "excluded_pending": 10,
+    "completed": 2,
+    "total_protected": 58
+  },
+  "intended_transition": {
+    "from": {"state": "RUNNING", "claimed_at": "<set>", "owner": "<worker_1|worker_2>"},
+    "to": {"state": "RESERVED", "claimed_at": null, "completed_at": null, "owner": "scheduler"}
+  },
+  "field_semantics": "Dispatch predicate (worker_single.py get_unclaimed_roots / supervisor get_unclaimed_roots) treats any record with claimed_at is not None as claimed; clearing claimed_at makes a root eligible. RESERVED/scheduler is the canonical unclaimed baseline from create_ledger.py.",
+  "preserved": [
+    "Original J9 PID 894718",
+    "Supervisor PID 1659404 (quiesced gracefully via SIGINT)",
+    "Deployed WSL-path fix",
+    "Deployed journal-replay idempotence fix",
+    "Historical claim/event log (performance log) - backed up, not rewritten",
+    "Mathematical journals and checkpoints - backed up, not modified",
+    "All 58 protected ledger records"
+  ],
+  "backups": {
+    "dir": ".rc_backup_20261224_121606",
+    "files": [
+      "reservation_ledger.jsonl (1fcd193f...)",
+      "TW2_J9_TWO_WORKER_PERFORMANCE_LOG.jsonl (2b9b1435...)",
+      "two_worker_supervisor_replay.json (b9160ce5...)",
+      "worker_worker_1_results.jsonl (9a9d98d0...)",
+      "worker_worker_2_results.jsonl (da8062666c...)",
+      "worker_worker_1_on_z.ckpt (031a1abc...)",
+      "worker_worker_2_on_z.ckpt (b0d07584...)",
+      "two_worker_supervisor.pid"
+    ],
+    "verify": "byte-for-byte OK (all matched)"
+  },
+  "transaction": {
+    "transitioned_from_RUNNING_to_RESERVED": 8462,
+    "no_duplicates": True,
+    "no_protected_modified": True,
+    "atomic_replace": True,
+    "temp_file_then_fsync": True,
+    "post_hash_matched": "73c6f0e41e59255444769975a37abad02283f078bb49bed759919e8757f2d5dc"
+  },
+  "conclusion": "Recovery transaction verified. All 8,462 target roots are RESERVED/unclaimed and dispatchable; all 58 protected records preserved; ledger structurally valid; total root population 8,520."
+}

@@ -1,0 +1,48 @@
+{
+  "audit": "TW2 J9 controlled-recovery ledger audit (post-transaction)",
+  "task_id": "TW2-J9-RC-01",
+  "timestamp_utc": "2026-12-24T00:18:00Z",
+  "ledger": {
+    "path": "/mnt/c/Users/admin/Documents/Default Project/tw2_01_build/reservation_ledger.jsonl",
+    "pre_recovery_sha256": "1fcd193fc9f1d8deaa3c8e50e5cae6c1d737dcd7889923e7bc1d835937650c34",
+    "pre_recovery_size": 960568,
+    "post_recovery_sha256": "73c6f0e41e59255444769975a37abad02283f078bb49bed759919e8757f2d5dc",
+    "post_recovery_size": 861299,
+    "total_rows": 8520,
+    "parse_valid": true,
+    "duplicate_root_ids": 0
+  },
+  "state_counts": {
+    "RESERVED": 8462,
+    "ABANDONED_CONFIRMED": 5,
+    "ACTIVE_CONFIRMED": 41,
+    "PENDING_CONFIRMED": 10,
+    "COMPLETE": 2,
+    "RUNNING": 0,
+    "TOTAL": 8520
+  },
+  "dispatchable_pool": {
+    "reserved_count": 8462,
+    "reserved_equals_census_target": true,
+    "target_missing": 0,
+    "target_extra": 0,
+    "claimed_residual_fields": 0
+  },
+  "protected_records": {
+    "abandoned_roots": [15000, 15022, 15043, 15044, 15045],
+    "abandoned_count": 5,
+    "active_count": 41,
+    "excluded_pending_roots": [16435, 16437, 16439, 16495, 16504, 16521, 16523, 16525, 16585, 16596],
+    "excluded_pending_count": 10,
+    "excluded_still_excluded_by_predicate": true,
+    "complete_roots": [15046, 15052],
+    "complete_count": 2,
+    "protected_total": 58
+  },
+  "cross_checks": {
+    "no_excluded_root_dispatchable": true,
+    "no_completed_root_dispatchable": true,
+    "no_protected_root_modified": true
+  },
+  "conclusion": "Recovery transaction verified. All 8,462 target roots are RESERVED/unclaimed and dispatchable; all 58 protected records preserved; ledger structurally valid; total root population 8,520."
+}
